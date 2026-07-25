@@ -180,3 +180,9 @@ Include:
 **Kenny Jean-Baptiste**
 
 Part of the **Acme Analytics Terraform Portfolio**, demonstrating secure and scalable website hosting on AWS.
+
+---
+
+## License
+
+This project is licensed under the MIT License.
